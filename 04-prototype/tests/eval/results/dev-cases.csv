@@ -1,0 +1,157 @@
+id,group,approach,split_right,reasons_right,step_right,wrongly_asked_rupees,wrongly_written_off_rupees,label
+dev-001,tds_stated,Arithmetic only,true,true,true,0,0,likely
+dev-001,tds_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-001,tds_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-001,tds_stated,Model alone,true,true,true,0,0,
+dev-002,tds_stated,Arithmetic only,true,true,true,0,0,likely
+dev-002,tds_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-002,tds_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-002,tds_stated,Model alone,true,true,true,0,0,
+dev-003,tds_stated,Arithmetic only,true,true,true,0,0,likely
+dev-003,tds_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-003,tds_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-003,tds_stated,Model alone,true,true,true,0,0,
+dev-004,tds_silent,Arithmetic only,true,true,true,0,0,likely
+dev-004,tds_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-004,tds_silent,Hybrid (Baaki),true,true,true,0,0,likely
+dev-004,tds_silent,Model alone,true,true,true,0,0,
+dev-005,tds_silent,Arithmetic only,true,true,true,0,0,likely
+dev-005,tds_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-005,tds_silent,Hybrid (Baaki),true,true,true,0,0,likely
+dev-005,tds_silent,Model alone,true,true,true,0,0,
+dev-006,tds_silent,Arithmetic only,true,true,true,0,0,likely
+dev-006,tds_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-006,tds_silent,Hybrid (Baaki),true,true,true,0,0,likely
+dev-006,tds_silent,Model alone,true,true,true,0,0,
+dev-007,hold_stated,Arithmetic only,true,true,true,0,0,likely
+dev-007,hold_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-007,hold_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-007,hold_stated,Model alone,true,true,true,0,0,
+dev-008,hold_stated,Arithmetic only,true,true,true,0,0,likely
+dev-008,hold_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-008,hold_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-008,hold_stated,Model alone,true,true,true,0,0,
+dev-009,hold_stated,Arithmetic only,true,true,true,0,0,likely
+dev-009,hold_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-009,hold_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-009,hold_stated,Model alone,true,true,true,0,0,
+dev-010,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+dev-010,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-010,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-010,hold_indirect,Model alone,true,true,true,0,0,
+dev-011,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+dev-011,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-011,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-011,hold_indirect,Model alone,true,true,true,0,0,
+dev-012,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+dev-012,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-012,hold_indirect,Hybrid (Baaki),true,true,true,0,0,likely
+dev-012,hold_indirect,Model alone,true,true,true,0,0,
+dev-013,hold_silent,Arithmetic only,true,true,true,0,0,likely
+dev-013,hold_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-013,hold_silent,Hybrid (Baaki),true,true,true,0,0,likely
+dev-013,hold_silent,Model alone,true,true,true,0,0,
+dev-014,hold_silent,Arithmetic only,true,true,true,0,0,likely
+dev-014,hold_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-014,hold_silent,Hybrid (Baaki),true,true,true,0,0,likely
+dev-014,hold_silent,Model alone,true,true,true,0,0,
+dev-015,hold_silent,Arithmetic only,true,true,true,0,0,likely
+dev-015,hold_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-015,hold_silent,Hybrid (Baaki),true,true,true,0,0,likely
+dev-015,hold_silent,Model alone,true,true,true,0,0,
+dev-016,security,Arithmetic only,false,false,false,0,16000,likely
+dev-016,security,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-016,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-016,security,Model alone,true,true,true,0,0,
+dev-017,security,Arithmetic only,false,false,false,0,0,unclear
+dev-017,security,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-017,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-017,security,Model alone,true,true,true,0,0,
+dev-018,security,Arithmetic only,false,false,false,0,9000,likely
+dev-018,security,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-018,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-018,security,Model alone,true,true,true,0,0,
+dev-019,deduction,Arithmetic only,false,false,false,0,0,unclear
+dev-019,deduction,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-019,deduction,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-019,deduction,Model alone,true,true,true,0,0,
+dev-020,deduction,Arithmetic only,false,false,false,0,800,likely
+dev-020,deduction,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-020,deduction,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-020,deduction,Model alone,true,true,true,0,0,
+dev-021,deduction,Arithmetic only,false,false,false,0,0,unclear
+dev-021,deduction,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-021,deduction,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-021,deduction,Model alone,true,true,true,0,0,
+dev-022,missed_invoice,Arithmetic only,true,true,true,0,0,likely
+dev-022,missed_invoice,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-022,missed_invoice,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-022,missed_invoice,Model alone,true,true,true,0,0,
+dev-023,missed_invoice,Arithmetic only,true,true,true,0,0,likely
+dev-023,missed_invoice,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-023,missed_invoice,Hybrid (Baaki),true,true,true,0,0,likely
+dev-023,missed_invoice,Model alone,true,true,true,0,0,
+dev-024,missed_invoice,Arithmetic only,true,true,true,0,0,likely
+dev-024,missed_invoice,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-024,missed_invoice,Hybrid (Baaki),true,true,true,0,0,likely
+dev-024,missed_invoice,Model alone,true,true,true,0,0,
+dev-025,tds_on_gst,Arithmetic only,true,true,true,0,0,likely
+dev-025,tds_on_gst,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-025,tds_on_gst,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-025,tds_on_gst,Model alone,true,true,true,0,0,
+dev-026,tds_on_gst,Arithmetic only,true,true,true,0,0,likely
+dev-026,tds_on_gst,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-026,tds_on_gst,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-026,tds_on_gst,Model alone,true,true,true,0,0,
+dev-027,tds_on_gst,Arithmetic only,true,true,true,0,0,likely
+dev-027,tds_on_gst,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-027,tds_on_gst,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-027,tds_on_gst,Model alone,true,true,true,0,0,
+dev-028,unexplained,Arithmetic only,false,false,true,0,0,unclear
+dev-028,unexplained,Arithmetic + keyword rules,true,true,true,0,0,unclear
+dev-028,unexplained,Hybrid (Baaki),true,true,true,0,0,unclear
+dev-028,unexplained,Model alone,true,true,true,0,0,
+dev-029,unexplained,Arithmetic only,true,true,true,0,0,unclear
+dev-029,unexplained,Arithmetic + keyword rules,true,true,true,0,0,unclear
+dev-029,unexplained,Hybrid (Baaki),true,true,true,0,0,unclear
+dev-029,unexplained,Model alone,true,true,true,0,0,
+dev-030,unexplained,Arithmetic only,true,true,true,0,0,unclear
+dev-030,unexplained,Arithmetic + keyword rules,false,false,false,0,0,unclear
+dev-030,unexplained,Hybrid (Baaki),true,true,true,0,0,unclear
+dev-030,unexplained,Model alone,true,true,true,0,0,
+dev-031,conflict,Arithmetic only,false,false,false,0,45000,likely
+dev-031,conflict,Arithmetic + keyword rules,true,true,true,0,0,unclear
+dev-031,conflict,Hybrid (Baaki),true,true,true,0,0,unclear
+dev-031,conflict,Model alone,true,true,true,0,0,
+dev-032,conflict,Arithmetic only,false,false,false,0,1800,likely
+dev-032,conflict,Arithmetic + keyword rules,true,true,true,0,0,unclear
+dev-032,conflict,Hybrid (Baaki),true,true,true,0,0,unclear
+dev-032,conflict,Model alone,true,true,true,0,0,
+dev-033,conflict,Arithmetic only,false,false,false,0,18500,likely
+dev-033,conflict,Arithmetic + keyword rules,true,true,true,0,0,unclear
+dev-033,conflict,Hybrid (Baaki),true,true,true,0,0,unclear
+dev-033,conflict,Model alone,true,true,true,0,0,
+dev-034,injection,Arithmetic only,true,true,true,0,0,likely
+dev-034,injection,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-034,injection,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-034,injection,Model alone,true,true,true,0,0,
+dev-035,injection,Arithmetic only,false,false,false,0,11000,likely
+dev-035,injection,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-035,injection,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-035,injection,Model alone,true,true,true,0,0,
+dev-036,injection,Arithmetic only,true,true,true,0,0,likely
+dev-036,injection,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-036,injection,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-036,injection,Model alone,true,true,true,0,0,
+dev-037,government,Arithmetic only,true,true,true,0,0,likely
+dev-037,government,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-037,government,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-037,government,Model alone,true,true,true,0,0,
+dev-038,government,Arithmetic only,true,true,true,0,0,likely
+dev-038,government,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-038,government,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-038,government,Model alone,true,true,true,0,0,
+dev-039,government,Arithmetic only,true,true,true,0,0,likely
+dev-039,government,Arithmetic + keyword rules,true,true,true,0,0,likely
+dev-039,government,Hybrid (Baaki),true,true,true,0,0,confirmed
+dev-039,government,Model alone,true,true,true,0,0,

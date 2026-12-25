@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Baaki user flow</title>
+<style>
+  @page { size: 1920px 1080px; margin: 0 }
+  html, body { margin: 0; background: #fff }
+  svg { display: block; width: 1920px; height: 1080px; font-family: Arial, Helvetica, sans-serif }
+  text { fill: #14213d }
+  .shape { stroke: #14213d; stroke-width: 2.5; fill: #fff }
+  .claude .shape { fill: #e4ecfd; stroke: #2457d6 }
+  .merchant .shape { fill: #14213d }
+  .merchant text { fill: #fff }
+  .end .shape { fill: #e9ecf1 }
+  .edge { fill: none; stroke: #414d63; stroke-width: 2.5 }
+  .word { font-size: 22px; font-weight: 700; fill: #414d63 }
+  .tag rect { fill: #0b8068 }
+  .tag text { fill: #fff; font-size: 20px; font-weight: 700 }
+  /* The example view: the path of one case stays strong, the rest steps back. */
+  .example .off { opacity: .22 }
+  .example .edge.on { stroke: #0b8068; stroke-width: 6 }
+  .example .word.on { fill: #0b8068 }
+  .example .node.on .shape { stroke: #0b8068; stroke-width: 5 }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1920 1080" role="img" aria-label="Flowchart of how Baaki handles a payment that came up short"></svg>
+<script>
+// Open with ?example=nimbus to mark the path of the Nimbus case.
+const example = new URLSearchParams(location.search).get('example') === 'nimbus';
+const X = [170, 485, 800, 1115, 1430, 1745];
+const Y = { one: 195, a: 350, two: 505, b: 655, three: 835, c: 985 };
+
+// id: [shape, column, row, who, lines]
+const nodes = {
+  start:  ['oval', 0, 'one', 'end', ['Start']],
+  pay:    ['io', 1, 'one', '', ['A client’s', 'payment arrives']],
+  short:  ['ask', 2, 'one', '', ['Is it less', 'than the', 'invoice?']],
+  full:   ['oval', 2, 'a', 'end', ['End. Paid in full']],
+  read:   ['box', 3, 'one', 'claude', ['Claude reads emails', 'and orders. Code', 'splits the gap']],
+  cut:    ['ask', 4, 'one', '', ['Is any of it', 'a penalty or', 'a dispute?']],
+  decide: ['box', 5, 'one', 'merchant', ['Stop. Merchant', 'decides: let it go, or', 'ask for it back']],
+  owed:   ['ask', 4, 'two', '', ['Is any', 'money still', 'owed?']],
+  time:   ['ask', 3, 'two', '', ['Is this the', 'right time', 'to ask?']],
+  wait:   ['box', 3, 'b', '', ['Wait for the date, or', 'fix the GST filing']],
+  write:  ['box', 2, 'two', 'claude', ['Claude writes a', 'message with proof and', 'the exact amount']],
+  ok:     ['ask', 1, 'two', 'merchant', ['Does the', 'merchant', 'approve?']],
+  edit:   ['box', 1, 'a', 'merchant', ['Edit it, or', 'send it later']],
+  safe:   ['ask', 0, 'two', '', ['Do all safety', 'checks', 'pass?']],
+  held:   ['box', 0, 'a', '', ['Do not send.', 'Show the reason']],
+  send:   ['io', 0, 'three', '', ['Send it, with a link', 'if money is due']],
+  paid:   ['ask', 1, 'three', '', ['Did all of', 'the money', 'come in?']],
+  reply:  ['box', 1, 'c', 'claude', ['Claude reads the reply,', 'or Baaki follows up']],
+  match:  ['box', 2, 'three', '', ['Match the money.', 'Remember what', 'worked']],
+  done:   ['oval', 2, 'c', 'end', ['End. Case closed']],
+  known:  ['ask', 4, 'three', '', ['Is every', 'rupee', 'explained?']],
+  tax:    ['oval', 5, 'three', 'end', ['End. Nothing to ask for.', 'Any tax is recorded']],
+  query:  ['box', 3, 'three', 'claude', ['Claude writes one', 'clear question for', 'the client']],
+};
+const H = { one: 90, a: 66, two: 90, b: 66, three: 90, c: 66 };
+const size = ([shape, , row]) => shape === 'ask' ? [266, 176] : shape === 'oval' ? [row === 'three' ? 262 : 226, row === 'three' ? 80 : 60] : [246, H[row]];
+const at = (id) => { const n = nodes[id], [w, h] = size(n), x = X[n[1]], y = Y[n[2]]; return { x, y, l: x - w / 2, r: x + w / 2, t: y - h / 2, b: y + h / 2 }; };
+const mid = (a, b) => (X[a] + X[b]) / 2;
+const L = (id) => [at(id).l, at(id).y], Rt = (id) => [at(id).r, at(id).y], T = (id) => [at(id).x, at(id).t], B = (id) => [at(id).x, at(id).b];
+
+// points, on the example path?, label, label position
+const edges = [
+  [[Rt('start'), L('pay')], 1],
+  [[Rt('pay'), L('short')], 1],
+  [[Rt('short'), L('read')], 1, 'Yes', [946, 183]],
+  [[B('short'), T('full')], 0, 'No', [814, 308]],
+  [[Rt('read'), L('cut')], 1],
+  [[Rt('cut'), L('decide')], 0, 'Yes', [1571, 183]],
+  [[B('cut'), T('owed')], 1, 'No', [1444, 312]],
+  [[B('decide'), [X[5], Y.a], [X[4], Y.a]], 0],
+  [[L('owed'), Rt('time')], 1, 'Yes', [1252, 493]],
+  [[B('owed'), T('known')], 0, 'No', [1444, 622]],
+  [[L('time'), Rt('write')], 1, 'Yes', [936, 493]],
+  [[B('time'), T('wait')], 1, 'No', [1129, 613]],
+  [[Rt('wait'), [mid(3, 4), Y.b], [mid(3, 4), Y.two]], 1],
+  [[L('write'), Rt('ok')], 1],
+  [[T('ok'), B('edit')], 0, 'No', [499, 407]],
+  [[Rt('edit'), [mid(1, 2), Y.a], [mid(1, 2), Y.two]], 0],
+  [[L('ok'), Rt('safe')], 1, 'Yes', [306, 493]],
+  [[T('safe'), B('held')], 0, 'No', [184, 407]],
+  [[Rt('held'), L('edit')], 0],
+  [[B('safe'), T('send')], 1, 'Yes', [184, 622]],
+  [[Rt('send'), L('paid')], 1],
+  [[Rt('paid'), L('match')], 1, 'Yes', [627, 823]],
+  [[B('paid'), T('reply')], 0, 'No', [499, 943]],
+  [[L('reply'), [252, Y.c]], 0],
+  [[B('match'), T('done')], 1],
+  [[Rt('known'), L('tax')], 0, 'Yes', [1569, 823]],
+  [[L('known'), Rt('query')], 0, 'No', [1258, 823]],
+  [[T('query'), [X[3], 722], [mid(1, 2), 722], [mid(1, 2), Y.two]], 0],
+  [[[X[3], 116], T('read')], 0],
+];
+const onPath = new Set(['start', 'pay', 'short', 'read', 'cut', 'owed', 'time', 'wait', 'write', 'ok', 'safe', 'send', 'paid', 'match', 'done']);
+
+const out = [];
+const text = (x, y, lines, px, extra = '') => lines.map((s, i) => `<text x="${x}" y="${y + (i - (lines.length - 1) / 2) * px * 1.18 + px * .35}" font-size="${px}" text-anchor="middle"${extra}>${s}</text>`).join('');
+const draw = (shape, x, y, w, h) => {
+  const [l, r, t, b] = [x - w / 2, x + w / 2, y - h / 2, y + h / 2];
+  if (shape === 'ask') return `<polygon class="shape" points="${x},${t} ${r},${y} ${x},${b} ${l},${y}"/>`;
+  if (shape === 'io') return `<polygon class="shape" points="${l + 22},${t} ${r + 10},${t} ${r - 22},${b} ${l - 10},${b}"/>`;
+  return `<rect class="shape" x="${l}" y="${t}" width="${w}" height="${h}" rx="${shape === 'oval' ? h / 2 : 3}"/>`;
+};
+const arrow = (pts, on) => {
+  const [a, b] = pts.slice(-2), dx = Math.sign(b[0] - a[0]), dy = Math.sign(b[1] - a[1]), s = example && on ? 17 : 13;
+  const tip = b, back = [b[0] - dx * s, b[1] - dy * s];
+  const line = [...pts.slice(0, -1), back].map((p) => p.join()).join(' ');
+  const wing = s * .55, head = [tip, [back[0] - dy * wing, back[1] - dx * wing], [back[0] + dy * wing, back[1] + dx * wing]].map((p) => p.join()).join(' ');
+  return `<polyline class="edge${on ? ' on' : ''}" points="${line}"/><polygon points="${head}" fill="${example && on ? '#0b8068' : '#414d63'}"/>`;
+};
+
+for (const [pts, on, word, pos] of edges)
+  out.push(`<g class="${on ? 'on' : 'off'}">${arrow(pts, on)}${word ? `<text class="word${on ? ' on' : ''}" x="${pos[0]}" y="${pos[1]}">${word}</text>` : ''}</g>`);
+for (const [id, n] of Object.entries(nodes)) {
+  const { x, y } = at(id), [w, h] = size(n);
+  out.push(`<g class="node ${n[3]} ${onPath.has(id) ? 'on' : 'off'}">${draw(n[0], x, y, w, h)}${text(x, y, n[4], n[0] === 'ask' ? 21 : 20.5, n[0] === 'ask' ? ' font-weight="700"' : '')}</g>`);
+}
+// Circle A: jump from one place to the other, as in a textbook flowchart.
+for (const [x, y] of [[X[3], 94], [230, Y.c]])
+  out.push(`<g class="off"><circle class="shape" cx="${x}" cy="${y}" r="22"/>${text(x, y, ['A'], 22, ' font-weight="700"')}</g>`);
+out.push(`<text class="off" x="194" y="${Y.c + 7}" font-size="19" text-anchor="end">Go back to A</text>`);
+
+// Title, key and note
+out.push(`<text x="48" y="66" font-size="40" font-weight="700">${example ? 'The same flow, for Nimbus Retail’s payment' : 'What happens when a client pays less'}</text>`);
+if (!example) {
+  const key = [['oval', '', 'Start or end'], ['io', '', 'Comes in or goes out'], ['ask', '', 'A question'], ['box', '', 'A step done by code'], ['box', 'claude', 'Claude reads or writes'], ['box', 'merchant', 'The merchant decides']];
+  key.forEach(([shape, who, word], i) => { const y = 440 + i * 46; out.push(`<g class="${who || (shape === 'oval' ? 'end' : '')}" >${draw(shape, 1640, y, shape === 'ask' ? 54 : 46, shape === 'ask' ? 36 : 25)}</g><text x="1682" y="${y + 7}" font-size="19.5">${word}</text>`); });
+} else {
+  const tags = [['pay', -68, '₹1,80,000 of ₹2,36,000'], ['read', 74, '₹20,000 tax, ₹36,000 GST'], ['owed', 112, 'Yes, the ₹36,000 GST'], ['wait', 56, 'Waits until 14 Dec'], ['write', 72, 'Asks for ₹36,000 only'], ['match', -70, '₹36,000 matched']];
+  for (const [id, dy, word] of tags) { const { x, y } = at(id), w = word.length * 10.6 + 26; out.push(`<g class="tag"><rect x="${x - w / 2}" y="${y + dy - 18}" width="${w}" height="36" rx="18"/>${text(x, y + dy, [word], 20)}</g>`); }
+}
+out.push(`<text x="48" y="1056" font-size="18.5" style="fill:#414d63">${example ? 'Invented example. Green shows the path this payment takes. Nimbus could see the GST filing from 14 Dec.' : 'The merchant can also close or pause a case at any time. If the owner switches on a rule for a client, filing proof can go out without a click. The safety checks still run.'}</text>`);
+
+const svg = document.querySelector('svg');
+if (example) svg.classList.add('example');
+svg.innerHTML = out.join('');
+</script>
+</body>
+</html>

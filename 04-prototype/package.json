@@ -1,0 +1,44 @@
+{
+  "name": "baaki-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Concept prototype. Not affiliated with Razorpay. Synthetic data only.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite --config source-code/vite.config.ts",
+    "build": "vite build --config source-code/vite.config.ts",
+    "build:demo": "vite build --config source-code/vite.demo.config.ts",
+    "start": "npm run build && node --import tsx source-code/src/server/main.ts",
+    "typecheck": "tsc -p source-code/tsconfig.json --noEmit",
+    "test": "vitest run --config source-code/vitest.config.ts",
+    "test:e2e": "playwright test --config source-code/playwright.config.ts",
+    "eval": "node --import tsx tests/eval/run.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@hono/node-server": "^2.1.13",
+    "hono": "^5.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "@fontsource/anek-devanagari": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

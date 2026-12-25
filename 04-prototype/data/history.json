@@ -1,0 +1,205 @@
+{
+ "notice": "Synthetic history, replayed through the real agent code when the demo starts.",
+ "today": "2026-12-16T10:30:00+05:30",
+ "habits": [
+  {
+   "id": "nimbus:gst_hold",
+   "clientId": "nimbus",
+   "kind": "gst_hold",
+   "times": 1,
+   "lastSeen": "2026-10-22",
+   "daysWithoutProof": [
+    41
+   ]
+  },
+  {
+   "id": "nimbus:tds:10:false",
+   "clientId": "nimbus",
+   "kind": "tds_rate",
+   "rate": 10,
+   "onTotal": false,
+   "times": 1,
+   "lastSeen": "2026-10-22"
+  },
+  {
+   "id": "sagar:tds:2:false",
+   "clientId": "sagar",
+   "kind": "tds_rate",
+   "rate": 2,
+   "onTotal": false,
+   "times": 2,
+   "lastSeen": "2026-10-30"
+  }
+ ],
+ "events": [
+  {
+   "type": "payment",
+   "eventId": "evt_harbour1",
+   "credit": {
+    "id": "pay_harbour1",
+    "clientId": "harbour",
+    "amount": 9800000,
+    "receivedAt": "2026-12-03T12:10:00+05:30",
+    "reference": "NEFT N337260011",
+    "invoiceNumbers": [
+     "KS/26-27/0133"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_tarangpur1",
+   "credit": {
+    "id": "pay_tarangpur1",
+    "clientId": "tarangpur",
+    "amount": 45600000,
+    "receivedAt": "2026-12-04T15:40:00+05:30",
+    "reference": "NEFT N338260455",
+    "invoiceNumbers": [
+     "KS/26-27/0129"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_veda1",
+   "credit": {
+    "id": "pay_veda1",
+    "clientId": "veda",
+    "amount": 27000000,
+    "receivedAt": "2026-12-08T11:25:00+05:30",
+    "reference": "NEFT N342260781",
+    "invoiceNumbers": [
+     "KS/26-27/0136"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_arka1",
+   "credit": {
+    "id": "pay_arka1",
+    "clientId": "arka",
+    "amount": 17400000,
+    "receivedAt": "2026-12-09T10:05:00+05:30",
+    "reference": "NEFT N343260102",
+    "invoiceNumbers": [
+     "KS/26-27/0139"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_meridian1",
+   "credit": {
+    "id": "pay_meridian1",
+    "clientId": "meridian",
+    "amount": 12180000,
+    "receivedAt": "2026-12-09T16:30:00+05:30",
+    "reference": "NEFT N343260998",
+    "invoiceNumbers": [
+     "KS/26-27/0131",
+     "KS/26-27/0134",
+     "KS/26-27/0137"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_tamarind1",
+   "credit": {
+    "id": "pay_tamarind1",
+    "clientId": "tamarind",
+    "amount": 8496000,
+    "receivedAt": "2026-12-10T13:15:00+05:30",
+    "reference": "NEFT N344260310",
+    "invoiceNumbers": [
+     "KS/26-27/0140"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_quill1",
+   "credit": {
+    "id": "pay_quill1",
+    "clientId": "quill",
+    "amount": 12420000,
+    "receivedAt": "2026-12-10T17:50:00+05:30",
+    "reference": "NEFT N344260744",
+    "invoiceNumbers": [
+     "KS/26-27/0138"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_nimbus1",
+   "credit": {
+    "id": "pay_nimbus1",
+    "clientId": "nimbus",
+    "amount": 18000000,
+    "receivedAt": "2026-12-11T14:05:00+05:30",
+    "reference": "NEFT N345260214",
+    "invoiceNumbers": [
+     "KS/26-27/0142"
+    ]
+   }
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_sagar1",
+   "credit": {
+    "id": "pay_sagar1",
+    "clientId": "sagar",
+    "amount": 9800000,
+    "receivedAt": "2026-12-11T18:20:00+05:30",
+    "reference": "NEFT N345260690",
+    "invoiceNumbers": [
+     "KS/26-27/0135"
+    ]
+   }
+  },
+  {
+   "type": "tick",
+   "at": "2026-12-14T09:00:00+05:30"
+  },
+  {
+   "type": "approve",
+   "at": "2026-12-14T11:20:00+05:30",
+   "case": "case_pay_harbour1",
+   "user": "Asha Menon"
+  },
+  {
+   "type": "payment",
+   "eventId": "evt_prism1",
+   "credit": {
+    "id": "pay_prism1",
+    "clientId": "prism",
+    "amount": 10780000,
+    "receivedAt": "2026-12-14T15:35:00+05:30",
+    "reference": "NEFT N348260127",
+    "invoiceNumbers": [
+     "KS/26-27/0141"
+    ]
+   }
+  },
+  {
+   "type": "reply",
+   "at": "2026-12-15T10:45:00+05:30",
+   "doc": {
+    "id": "harbour-reply",
+    "clientId": "harbour",
+    "kind": "email",
+    "title": "Re: Invoice 0133",
+    "from": "Maria D'Souza, Harbour Events",
+    "date": "2026-12-15",
+    "text": "Hi Asha,\nThank you for the filing details, I can see the credit now. The GST amount of Rs 18,000 is added to our run on 18 December.\nMaria"
+   }
+  },
+  {
+   "type": "tick",
+   "at": "2026-12-16T09:00:00+05:30"
+  }
+ ]
+}

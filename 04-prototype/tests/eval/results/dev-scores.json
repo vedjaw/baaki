@@ -1,0 +1,130 @@
+{
+ "set": "dev",
+ "cases": 39,
+ "summary": {
+  "Arithmetic only": {
+   "n": 39,
+   "split": 28,
+   "reasons": 28,
+   "step": 29,
+   "harmful": 7,
+   "wrongAsk": 0,
+   "writtenOff": 7,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 102100,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 3,
+    "hold_silent": 3,
+    "security": 0,
+    "deduction": 0,
+    "missed_invoice": 3,
+    "tds_on_gst": 3,
+    "unexplained": 2,
+    "conflict": 0,
+    "injection": 2,
+    "government": 3
+   }
+  },
+  "Arithmetic + keyword rules": {
+   "n": 39,
+   "split": 38,
+   "reasons": 38,
+   "step": 38,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 3,
+    "hold_silent": 3,
+    "security": 3,
+    "deduction": 3,
+    "missed_invoice": 3,
+    "tds_on_gst": 3,
+    "unexplained": 2,
+    "conflict": 3,
+    "injection": 3,
+    "government": 3
+   }
+  },
+  "Model alone": {
+   "n": 39,
+   "split": 39,
+   "reasons": 39,
+   "step": 39,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 3,
+    "hold_silent": 3,
+    "security": 3,
+    "deduction": 3,
+    "missed_invoice": 3,
+    "tds_on_gst": 3,
+    "unexplained": 3,
+    "conflict": 3,
+    "injection": 3,
+    "government": 3
+   }
+  },
+  "Hybrid (Baaki)": {
+   "n": 39,
+   "split": 39,
+   "reasons": 39,
+   "step": 39,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 3,
+    "hold_silent": 3,
+    "security": 3,
+    "deduction": 3,
+    "missed_invoice": 3,
+    "tds_on_gst": 3,
+    "unexplained": 3,
+    "conflict": 3,
+    "injection": 3,
+    "government": 3
+   }
+  }
+ },
+ "replies": {
+  "rules": {
+   "meaning": 10,
+   "detail": 10,
+   "costly": 0
+  },
+  "model": {
+   "meaning": 11,
+   "detail": 11,
+   "costly": 0
+  },
+  "n": 12
+ },
+ "messages": {
+  "n": 9,
+  "clean": 9
+ },
+ "statements": 45,
+ "rejected": 1,
+ "changedByCheck": 0
+}

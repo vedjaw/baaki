@@ -1,0 +1,43 @@
+{
+ "first_run": {
+  "what": "Test set, 120 cases, run once. Results: results/test-report-first-run.md",
+  "frozen_at": "2026-12-22T03:29:48+05:30",
+  "sha256": {
+   "tests/eval/build.ts": "f75588f69f48c0513575aa8b01b39d29c7b5d565af1ed50f615bb590656cda7a",
+   "tests/eval/cases-test.ts": "bba9c0ed03801e63c4b4d69f702de951d232c0687dc782408b520ba64e65b549",
+   "tests/eval/cases-replies.ts": "bc365a4620e20a5d62b9ac872cf214e9b3143619b8f15f0d8b8087959071d31c",
+   "tests/eval/arms.ts": "f4e0bc8ef2f826787a5ad1e15e29a7f18333f6e79430abad70a7ee91759a4130",
+   "tests/eval/score.ts": "ebb0dfd88013f2c226c3e7527cf21b3871275dce3b2a8a3fbf4bc09318a28f24",
+   "source-code/src/agent/jobs.ts": "cf94cd90d1270d038286d8922eac029326c87334789ba338c59884e55a21148d",
+   "source-code/src/adapters/llm-rules.ts": "cad39aa1695310e3e7786991f5e54251a8320940b038b529a29e0a5ddb92cec5",
+   "source-code/src/core/evidence.ts": "74aac1ba677d2f937b454596632276a7bca9066139cfa6fd47fc34ebb5231b50",
+   "source-code/src/core/solver.ts": "46413f697f6d8670942d56df60f3cc39cd9f41e206bb75c4873e16ff732d4905",
+   "source-code/src/core/explain.ts": "6a023c38a829ebcf99a45645de11b2882c67cab021a5536afde1801349a24440",
+   "source-code/src/core/planner.ts": "2a92ca40861f25f7d97756460606583c27384de7e510a5798f3ac0f81ea05917",
+   "source-code/src/core/drafts.ts": "3c24d5acbb6992dd4f56479e46dbbbb7f7ff591c0825b6bfc934fd2eabc6891a"
+  }
+ },
+ "second_run": {
+  "what": "Second test set, 36 new cases, run once after one rule was changed. Results: results/fresh-report.md",
+  "frozen_at": "2026-12-22T03:34:03+05:30",
+  "changed_since_first_run": [
+   "tests/eval/build.ts",
+   "source-code/src/core/explain.ts"
+  ],
+  "sha256": {
+   "tests/eval/build.ts": "66299033bdefb393cc16a8a99bf98a3499d8e53fa52ae6f336f6a4b5223e2644",
+   "tests/eval/cases-test.ts": "bba9c0ed03801e63c4b4d69f702de951d232c0687dc782408b520ba64e65b549",
+   "tests/eval/cases-replies.ts": "bc365a4620e20a5d62b9ac872cf214e9b3143619b8f15f0d8b8087959071d31c",
+   "tests/eval/arms.ts": "f4e0bc8ef2f826787a5ad1e15e29a7f18333f6e79430abad70a7ee91759a4130",
+   "tests/eval/score.ts": "ebb0dfd88013f2c226c3e7527cf21b3871275dce3b2a8a3fbf4bc09318a28f24",
+   "source-code/src/agent/jobs.ts": "cf94cd90d1270d038286d8922eac029326c87334789ba338c59884e55a21148d",
+   "source-code/src/adapters/llm-rules.ts": "cad39aa1695310e3e7786991f5e54251a8320940b038b529a29e0a5ddb92cec5",
+   "source-code/src/core/evidence.ts": "74aac1ba677d2f937b454596632276a7bca9066139cfa6fd47fc34ebb5231b50",
+   "source-code/src/core/solver.ts": "46413f697f6d8670942d56df60f3cc39cd9f41e206bb75c4873e16ff732d4905",
+   "source-code/src/core/explain.ts": "74b4256d7c767f7544ee40db348d7184baf6d2437065396a18ce1bfb75f13ab7",
+   "source-code/src/core/planner.ts": "2a92ca40861f25f7d97756460606583c27384de7e510a5798f3ac0f81ea05917",
+   "source-code/src/core/drafts.ts": "3c24d5acbb6992dd4f56479e46dbbbb7f7ff591c0825b6bfc934fd2eabc6891a",
+   "tests/eval/cases-fresh.ts": "982633d045693e64b8fd57b958a2389d4b16512934227521a91c1266e8836e82"
+  }
+ }
+}

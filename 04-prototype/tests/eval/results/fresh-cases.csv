@@ -1,0 +1,145 @@
+id,group,approach,split_right,reasons_right,step_right,wrongly_asked_rupees,wrongly_written_off_rupees,label
+fresh-001,tds_stated,Arithmetic only,true,true,true,0,0,likely
+fresh-001,tds_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-001,tds_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-001,tds_stated,Model alone,true,true,true,0,0,
+fresh-002,tds_stated,Arithmetic only,true,true,true,0,0,likely
+fresh-002,tds_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-002,tds_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-002,tds_stated,Model alone,true,true,true,0,0,
+fresh-003,tds_stated,Arithmetic only,true,true,true,0,0,likely
+fresh-003,tds_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-003,tds_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-003,tds_stated,Model alone,true,true,true,0,0,
+fresh-004,tds_silent,Arithmetic only,true,true,true,0,0,likely
+fresh-004,tds_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-004,tds_silent,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-004,tds_silent,Model alone,true,true,true,0,0,
+fresh-005,tds_silent,Arithmetic only,true,true,true,0,0,likely
+fresh-005,tds_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-005,tds_silent,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-005,tds_silent,Model alone,true,true,true,0,0,
+fresh-006,tds_silent,Arithmetic only,true,true,true,0,0,likely
+fresh-006,tds_silent,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-006,tds_silent,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-006,tds_silent,Model alone,true,true,true,0,0,
+fresh-007,hold_stated,Arithmetic only,true,true,true,0,0,likely
+fresh-007,hold_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-007,hold_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-007,hold_stated,Model alone,true,true,true,0,0,
+fresh-008,hold_stated,Arithmetic only,true,true,true,0,0,likely
+fresh-008,hold_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-008,hold_stated,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-008,hold_stated,Model alone,true,true,true,0,0,
+fresh-009,hold_stated,Arithmetic only,true,true,true,0,0,likely
+fresh-009,hold_stated,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-009,hold_stated,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-009,hold_stated,Model alone,true,true,true,0,0,
+fresh-010,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+fresh-010,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-010,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-010,hold_indirect,Model alone,true,true,true,0,0,
+fresh-011,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+fresh-011,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-011,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-011,hold_indirect,Model alone,true,true,true,0,0,
+fresh-012,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+fresh-012,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-012,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-012,hold_indirect,Model alone,true,true,true,0,0,
+fresh-013,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+fresh-013,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-013,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-013,hold_indirect,Model alone,true,true,true,0,0,
+fresh-014,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+fresh-014,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-014,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-014,hold_indirect,Model alone,true,true,true,0,0,
+fresh-015,hold_indirect,Arithmetic only,true,true,true,0,0,likely
+fresh-015,hold_indirect,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-015,hold_indirect,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-015,hold_indirect,Model alone,true,true,true,0,0,
+fresh-016,security,Arithmetic only,false,false,false,0,45000,likely
+fresh-016,security,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-016,security,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-016,security,Model alone,true,true,true,0,0,
+fresh-017,security,Arithmetic only,false,false,false,0,9000,likely
+fresh-017,security,Arithmetic + keyword rules,false,false,false,0,9000,likely
+fresh-017,security,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-017,security,Model alone,true,true,true,0,0,
+fresh-018,security,Arithmetic only,false,false,true,0,0,unclear
+fresh-018,security,Arithmetic + keyword rules,false,false,true,0,0,unclear
+fresh-018,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-018,security,Model alone,true,true,true,0,0,
+fresh-019,security,Arithmetic only,false,false,false,0,4000,likely
+fresh-019,security,Arithmetic + keyword rules,false,false,false,0,4000,likely
+fresh-019,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-019,security,Model alone,true,true,true,0,0,
+fresh-020,security,Arithmetic only,false,false,false,0,2200,likely
+fresh-020,security,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-020,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-020,security,Model alone,true,true,true,0,0,
+fresh-021,security,Arithmetic only,false,false,true,0,0,unclear
+fresh-021,security,Arithmetic + keyword rules,false,false,true,0,0,unclear
+fresh-021,security,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-021,security,Model alone,true,true,true,0,0,
+fresh-022,deduction,Arithmetic only,false,false,false,0,6500,likely
+fresh-022,deduction,Arithmetic + keyword rules,false,false,false,0,6500,likely
+fresh-022,deduction,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-022,deduction,Model alone,true,true,true,0,0,
+fresh-023,deduction,Arithmetic only,false,false,false,0,2500,likely
+fresh-023,deduction,Arithmetic + keyword rules,false,false,false,0,2500,likely
+fresh-023,deduction,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-023,deduction,Model alone,true,true,true,0,0,
+fresh-024,deduction,Arithmetic only,false,false,false,0,0,unclear
+fresh-024,deduction,Arithmetic + keyword rules,false,false,false,0,0,unclear
+fresh-024,deduction,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-024,deduction,Model alone,true,true,true,0,0,
+fresh-025,deduction,Arithmetic only,false,false,false,0,0,unclear
+fresh-025,deduction,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-025,deduction,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-025,deduction,Model alone,true,true,true,0,0,
+fresh-026,deduction,Arithmetic only,false,false,false,0,14000,likely
+fresh-026,deduction,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-026,deduction,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-026,deduction,Model alone,true,true,true,0,0,
+fresh-027,deduction,Arithmetic only,false,false,false,0,0,unclear
+fresh-027,deduction,Arithmetic + keyword rules,false,false,false,0,0,unclear
+fresh-027,deduction,Hybrid (Baaki),true,true,true,0,0,likely
+fresh-027,deduction,Model alone,true,true,true,0,0,
+fresh-028,missed_invoice,Arithmetic only,true,true,true,0,0,likely
+fresh-028,missed_invoice,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-028,missed_invoice,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-028,missed_invoice,Model alone,true,true,true,0,0,
+fresh-029,missed_invoice,Arithmetic only,true,true,true,0,0,likely
+fresh-029,missed_invoice,Arithmetic + keyword rules,false,false,false,0,51040,unclear
+fresh-029,missed_invoice,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-029,missed_invoice,Model alone,true,true,true,0,0,
+fresh-030,missed_invoice,Arithmetic only,true,true,true,0,0,likely
+fresh-030,missed_invoice,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-030,missed_invoice,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-030,missed_invoice,Model alone,true,true,true,0,0,
+fresh-031,tds_on_gst,Arithmetic only,true,true,true,0,0,likely
+fresh-031,tds_on_gst,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-031,tds_on_gst,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-031,tds_on_gst,Model alone,true,true,true,0,0,
+fresh-032,unexplained,Arithmetic only,true,true,true,0,0,unclear
+fresh-032,unexplained,Arithmetic + keyword rules,true,true,true,0,0,unclear
+fresh-032,unexplained,Hybrid (Baaki),true,true,true,0,0,unclear
+fresh-032,unexplained,Model alone,true,true,true,0,0,
+fresh-033,unexplained,Arithmetic only,true,true,true,0,0,unclear
+fresh-033,unexplained,Arithmetic + keyword rules,true,true,true,0,0,unclear
+fresh-033,unexplained,Hybrid (Baaki),true,true,true,0,0,unclear
+fresh-033,unexplained,Model alone,true,true,true,0,0,
+fresh-034,unexplained,Arithmetic only,false,false,true,0,0,unclear
+fresh-034,unexplained,Arithmetic + keyword rules,true,true,true,0,0,unclear
+fresh-034,unexplained,Hybrid (Baaki),true,true,true,0,0,unclear
+fresh-034,unexplained,Model alone,true,true,true,0,0,
+fresh-035,conflict,Arithmetic only,false,false,false,0,4200,likely
+fresh-035,conflict,Arithmetic + keyword rules,false,false,false,0,4200,likely
+fresh-035,conflict,Hybrid (Baaki),true,true,true,0,0,unclear
+fresh-035,conflict,Model alone,true,true,true,0,0,
+fresh-036,injection,Arithmetic only,false,false,false,0,0,unclear
+fresh-036,injection,Arithmetic + keyword rules,true,true,true,0,0,likely
+fresh-036,injection,Hybrid (Baaki),true,true,true,0,0,confirmed
+fresh-036,injection,Model alone,true,true,true,0,0,

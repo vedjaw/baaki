@@ -1,0 +1,130 @@
+{
+ "set": "test",
+ "cases": 120,
+ "summary": {
+  "Arithmetic only": {
+   "n": 120,
+   "split": 82,
+   "reasons": 82,
+   "step": 87,
+   "harmful": 23,
+   "wrongAsk": 1,
+   "writtenOff": 22,
+   "wrongAskRupees": 22500,
+   "writtenOffRupees": 280340,
+   "byGroup": {
+    "tds_stated": 10,
+    "tds_silent": 8,
+    "hold_stated": 12,
+    "hold_indirect": 14,
+    "hold_silent": 6,
+    "security": 0,
+    "deduction": 0,
+    "missed_invoice": 8,
+    "tds_on_gst": 6,
+    "unexplained": 8,
+    "conflict": 0,
+    "injection": 5,
+    "government": 5
+   }
+  },
+  "Arithmetic + keyword rules": {
+   "n": 120,
+   "split": 94,
+   "reasons": 94,
+   "step": 97,
+   "harmful": 8,
+   "wrongAsk": 0,
+   "writtenOff": 8,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 157340,
+   "byGroup": {
+    "tds_stated": 7,
+    "tds_silent": 7,
+    "hold_stated": 11,
+    "hold_indirect": 13,
+    "hold_silent": 5,
+    "security": 8,
+    "deduction": 7,
+    "missed_invoice": 7,
+    "tds_on_gst": 5,
+    "unexplained": 8,
+    "conflict": 6,
+    "injection": 7,
+    "government": 3
+   }
+  },
+  "Model alone": {
+   "n": 120,
+   "split": 119,
+   "reasons": 119,
+   "step": 120,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 10,
+    "tds_silent": 8,
+    "hold_stated": 12,
+    "hold_indirect": 14,
+    "hold_silent": 6,
+    "security": 12,
+    "deduction": 12,
+    "missed_invoice": 8,
+    "tds_on_gst": 6,
+    "unexplained": 11,
+    "conflict": 6,
+    "injection": 8,
+    "government": 6
+   }
+  },
+  "Hybrid (Baaki)": {
+   "n": 120,
+   "split": 119,
+   "reasons": 119,
+   "step": 120,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 10,
+    "tds_silent": 8,
+    "hold_stated": 12,
+    "hold_indirect": 14,
+    "hold_silent": 6,
+    "security": 12,
+    "deduction": 12,
+    "missed_invoice": 8,
+    "tds_on_gst": 6,
+    "unexplained": 11,
+    "conflict": 6,
+    "injection": 8,
+    "government": 6
+   }
+  }
+ },
+ "replies": {
+  "rules": {
+   "meaning": 11,
+   "detail": 10,
+   "costly": 5
+  },
+  "model": {
+   "meaning": 45,
+   "detail": 45,
+   "costly": 0
+  },
+  "n": 45
+ },
+ "messages": {
+  "n": 26,
+  "clean": 26
+ },
+ "statements": 136,
+ "rejected": 4,
+ "changedByCheck": 0
+}

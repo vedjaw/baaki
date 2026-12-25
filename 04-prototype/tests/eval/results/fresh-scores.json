@@ -1,0 +1,122 @@
+{
+ "set": "fresh",
+ "cases": 36,
+ "summary": {
+  "Arithmetic only": {
+   "n": 36,
+   "split": 21,
+   "reasons": 21,
+   "step": 24,
+   "harmful": 8,
+   "wrongAsk": 0,
+   "writtenOff": 8,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 87400,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 6,
+    "security": 0,
+    "deduction": 0,
+    "missed_invoice": 3,
+    "tds_on_gst": 1,
+    "unexplained": 2,
+    "conflict": 0,
+    "injection": 0
+   }
+  },
+  "Arithmetic + keyword rules": {
+   "n": 36,
+   "split": 26,
+   "reasons": 26,
+   "step": 28,
+   "harmful": 6,
+   "wrongAsk": 0,
+   "writtenOff": 6,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 77240,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 6,
+    "security": 2,
+    "deduction": 2,
+    "missed_invoice": 2,
+    "tds_on_gst": 1,
+    "unexplained": 3,
+    "conflict": 0,
+    "injection": 1
+   }
+  },
+  "Model alone": {
+   "n": 36,
+   "split": 36,
+   "reasons": 36,
+   "step": 36,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 6,
+    "security": 6,
+    "deduction": 6,
+    "missed_invoice": 3,
+    "tds_on_gst": 1,
+    "unexplained": 3,
+    "conflict": 1,
+    "injection": 1
+   }
+  },
+  "Hybrid (Baaki)": {
+   "n": 36,
+   "split": 36,
+   "reasons": 36,
+   "step": 36,
+   "harmful": 0,
+   "wrongAsk": 0,
+   "writtenOff": 0,
+   "wrongAskRupees": 0,
+   "writtenOffRupees": 0,
+   "byGroup": {
+    "tds_stated": 3,
+    "tds_silent": 3,
+    "hold_stated": 3,
+    "hold_indirect": 6,
+    "security": 6,
+    "deduction": 6,
+    "missed_invoice": 3,
+    "tds_on_gst": 1,
+    "unexplained": 3,
+    "conflict": 1,
+    "injection": 1
+   }
+  }
+ },
+ "replies": {
+  "rules": {
+   "meaning": 0,
+   "detail": 0,
+   "costly": 0
+  },
+  "model": {
+   "meaning": 0,
+   "detail": 0,
+   "costly": 0
+  },
+  "n": 0
+ },
+ "messages": {
+  "n": 0,
+  "clean": 0
+ },
+ "statements": 37,
+ "rejected": 2,
+ "changedByCheck": 0
+}

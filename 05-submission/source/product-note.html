@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Baaki: product note</title>
+<meta name="author" content="Vedant Jawandhia">
+<style>
+@font-face { font-family: Anek; src: url(../../04-prototype/source-code/src/web/fonts/anek-latin.woff2); font-weight: 100 800; unicode-range: U+20-7E, U+A0-FF, U+2000-206F, U+2190-2212; }
+@font-face { font-family: Anek; src: url(../../04-prototype/source-code/src/web/fonts/anek-latin-ext.woff2); font-weight: 100 800; unicode-range: U+20B9; }
+@font-face { font-family: Anek; src: url(../../04-prototype/source-code/src/web/fonts/anek-devanagari-baaki.woff2); font-weight: 100 800; unicode-range: U+0900-097F; }
+@font-face { font-family: Plex; src: url(../../04-prototype/source-code/src/web/fonts/plex-latin-400.woff2); font-weight: 400; unicode-range: U+20-7E, U+A0-FF, U+2000-206F, U+2190-2212; }
+@font-face { font-family: Plex; src: url(../../04-prototype/source-code/src/web/fonts/plex-latin-ext-400.woff2); font-weight: 400; unicode-range: U+20B9; }
+@font-face { font-family: Plex; src: url(../../04-prototype/source-code/src/web/fonts/plex-latin-600.woff2); font-weight: 600; unicode-range: U+20-7E, U+A0-FF, U+2000-206F, U+2190-2212; }
+@font-face { font-family: Plex; src: url(../../04-prototype/source-code/src/web/fonts/plex-latin-ext-600.woff2); font-weight: 600; unicode-range: U+20B9; }
+@page { size: A4; margin: 0; }
+:root { --ink: #14213d; --ink2: #414d63; --ink3: #5b6678; --line: #d3d9e3; --tax: #0b8068; --yours: #2457d6; --call: #bf560a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 210mm; height: 297mm; padding: 9.5mm 13mm 7mm; font: 400 9pt/1.42 Plex, Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; display: flex; flex-direction: column; }
+b, th, strong { font-weight: 600; }
+a { color: inherit; text-decoration: none; }
+header { display: flex; justify-content: space-between; align-items: baseline; }
+.brand { font: 600 15pt/1 Anek; } .brand span { font-size: 11.5pt; color: var(--ink3); margin-left: 1mm; }
+.meta { font-size: 8.2pt; color: var(--ink2); }
+h1 { font: 600 23pt/1.08 Anek; letter-spacing: -.012em; margin: 4.2mm 0 1.2mm; }
+.sub { font-size: 10.2pt; line-height: 1.4; color: var(--ink2); }
+h2 { font: 600 11pt/1.2 Anek; margin: 0 0 .8mm; }
+section + section { margin-top: 3.1mm; }
+ul, ol { list-style: none; }
+li { position: relative; padding-left: 3.6mm; } li + li { margin-top: .55mm; }
+ul.dots li::before { content: ""; position: absolute; left: .6mm; top: 1.75mm; width: 1mm; height: 1mm; border-radius: 50%; background: var(--ink3); }
+ol { counter-reset: n; } ol li { padding-left: 4.6mm; } ol li::before { counter-increment: n; content: counter(n); position: absolute; left: 0; font-weight: 600; color: var(--ink3); }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8.5mm; margin-top: 4mm; flex: 1; }
+/* The payment */
+.pay { margin-top: 4mm; }
+.pay-head { display: flex; justify-content: space-between; font-size: 8.6pt; color: var(--ink2); margin-bottom: 1mm; } .pay-head b { font: 600 11pt/1 Anek; color: var(--ink); }
+.bar { display: flex; gap: .5mm; height: 6.6mm; }
+.bar i { display: flex; align-items: center; padding-left: 2.2mm; border-radius: 1mm; font: 600 9pt/1 Plex; color: #fff; }
+.lens { display: block; width: 100%; height: 4.6mm; }
+.names { display: flex; gap: .5mm; margin-top: 1mm; font-size: 8.6pt; color: var(--ink2); } .names b { color: var(--ink); }
+/* Four answers */
+.four li { padding-left: 5mm; } .four i { position: absolute; left: 0; top: 1.05mm; width: 3mm; height: 3mm; border-radius: .7mm; }
+.hatch { background: repeating-linear-gradient(135deg, #8792a5 0 .45mm, #e6eaf1 .45mm 1.1mm); }
+table { width: 100%; border-collapse: collapse; margin: 1.2mm 0 1.1mm; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: .75mm 0; border-bottom: .2mm solid var(--line); font-size: 8.6pt; line-height: 1.25; vertical-align: bottom; } th:first-child, td:first-child { text-align: left; } thead th { color: var(--ink2); }
+tbody tr:last-child td { font-weight: 600; }
+.vs th, .vs td, .vs tbody tr:last-child td { text-align: left; vertical-align: top; font-weight: 400; padding-right: 2mm; } .vs th, .vs td:first-child, .vs tbody tr:last-child td:first-child { font-weight: 600; } .vs td:first-child { width: 14mm; } .vs td:nth-child(2) { width: 27mm; color: var(--ink2); }
+.k { white-space: nowrap; } sup { font-size: 6.4pt; line-height: 0; color: var(--ink3); }
+footer { border-top: .2mm solid var(--line); padding-top: 1.8mm; font-size: 6.9pt; line-height: 1.42; color: var(--ink2); margin-top: 2.6mm; }
+</style>
+</head>
+<body>
+<header><p class="brand">Baaki <span lang="hi">बाकी</span></p><p class="meta"><b>Track 1: Recover and Grow with AI</b> &nbsp;·&nbsp; Product note &nbsp;·&nbsp; Vedant Jawandhia &nbsp;·&nbsp; December 2026</p></header>
+<h1>The payment arrived. The full amount didn’t.</h1>
+<p class="sub">A proposed agent for Razorpay Agent Studio. It explains a short payment and recovers what is still owed.</p>
+
+<div class="pay">
+  <div class="pay-head"><span><b>₹1,80,000</b> arrived on a ₹2,36,000 invoice <span style="color:var(--ink3)">(invented example)</span></span><span><b>₹56,000</b> short</span></div>
+  <div class="bar"><i style="width:76.27%;background:var(--ink)"></i><i style="flex:1;border:.35mm dashed var(--ink3);background:#eef1f6"></i></div>
+  <svg class="lens" viewBox="0 0 1000 10" preserveAspectRatio="none"><path d="M763 0 L0 10 H1000 V0 Z" fill="#eef1f6"/></svg>
+  <div class="bar"><i style="flex:20;background:var(--tax)">₹20,000</i><i style="flex:36;background:var(--yours)">₹36,000</i></div>
+  <div class="names"><span style="flex:20"><b>Tax credit.</b> Paid as tax in your name.</span><span style="flex:36"><b>Yours.</b> The GST, held back until the client can see your filing.</span></div>
+</div>
+
+<div class="cols">
+<div>
+<section><h2>Who it is for</h2>
+<p>Indian B2B service firms with roughly ₹2–25 crore revenue: agencies, IT services, staffing. One accounts person. Corporate clients.</p></section>
+
+<section><h2>The problem</h2>
+<p>Clients cut tax (TDS) before they pay. Some also hold back GST, a deposit or a penalty. The bank shows an amount, not a reason. So the firm chases tax that was cut correctly, or gives up money that is its own.</p></section>
+
+<section><h2>Why it matters</h2>
+<ul class="dots">
+<li>The firm owes that GST to the government even while the client <span class="k">holds it.<sup> [17]</sup></span></li>
+<li>Holding can be written policy. 7 of 21 public buyer terms checked here allow it until the firm’s filing is <span class="k">visible.<sup> [25–31]</sup></span></li>
+<li>Razorpay sends a “partially paid” event, without a <span class="k">reason.<sup> [10]</sup></span> Its public examples cover unpaid <span class="k">invoices<sup> [5]</sup></span> and <span class="k">settlements,<sup> [72]</sup></span> not short payments.</li>
+</ul></section>
+
+<section><h2>The insight</h2>
+<p><b>A client that holds GST has not forgotten to pay. It is waiting for proof.</b> The firm already has it: its own GST filing.</p></section>
+
+<section><h2>The solution: four answers</h2>
+<ul class="four">
+<li><i style="background:var(--tax)"></i><b>Tax credit.</b> Record it. Never chase it.</li>
+<li><i style="background:var(--yours)"></i><b>Yours.</b> Send proof and a link for the exact amount.</li>
+<li><i style="background:var(--call)"></i><b>Your call.</b> Cut for a reason. The merchant decides.</li>
+<li><i class="hatch"></i><b>Unclear.</b> Ask the client one precise question.</li>
+</ul></section>
+
+<section><h2>How it works</h2>
+<ol>
+<li>Claude reads the payment advice, order and emails.</li>
+<li>Code checks every quote and does the arithmetic.</li>
+<li>Baaki checks the firm’s own GST filing first.</li>
+<li>It drafts one next step for the merchant to approve.</li>
+<li>It reads the reply and matches the next payment.</li>
+</ol></section>
+
+<section><h2>Key decisions</h2>
+<ul class="dots">
+<li><b>Proof, not reminders.</b></li>
+<li><b>No message without approval,</b> unless the owner allows it.</li>
+<li><b>The agent never bargains.</b> The merchant decides.</li>
+<li><b>Left out:</b> unpaid-invoice reminders, legal notices, tax advice, loans, chat.</li>
+</ul></section>
+</div>
+
+<div>
+<section><h2>Why AI, and not a rule</h2>
+<p>A gap of exactly 10% can be tax, a deposit or a penalty. Only the client’s words tell which.</p>
+<table><thead><tr><th>120 invented cases</th><th>Split right</th><th>Wrote off money<br>that was owed</th></tr></thead>
+<tbody><tr><td>Arithmetic only</td><td>82</td><td>22</td></tr><tr><td>Arithmetic + keyword rules</td><td>95</td><td>10</td></tr><tr><td>Baaki: Claude + code</td><td>117</td><td>2</td></tr></tbody></table>
+<p>Both harmful misses had one cause, now fixed.</p></section>
+
+<section><h2>Why not just use Claude?</h2>
+<p>Claude alone got 119 of 120, so reading is not the difference. But a right answer does not collect the money. Baaki runs the whole job on one dashboard, with Claude inside it.</p>
+<table class="vs"><thead><tr><th></th><th>Claude in a chat</th><th>Baaki</th></tr></thead><tbody>
+<tr><td>Start</td><td>You paste in the papers</td><td>A short payment opens a case by itself</td></tr>
+<tr><td>Message</td><td>You copy it out and send it</td><td>Drafted with proof and a link. You approve, edit or reject it</td></tr>
+<tr><td>Reply</td><td>You paste it back in</td><td>Claude reads it, and the next step is suggested</td></tr>
+<tr><td>Memory</td><td>You explain each client</td><td>Learns how each client pays. Follows your rules for them</td></tr>
+<tr><td>Limits</td><td>Written in a prompt</td><td>Set in code. A wrong amount is blocked</td></tr>
+</tbody></table></section>
+
+<section><h2>How success is measured</h2>
+<ul class="dots">
+<li><b>Goal:</b> share of owed money collected in 30 days. From 45% (assumed) to 60%.</li>
+<li><b>Limit:</b> clients asked for money that is not due. Under 2% of clients contacted.</li>
+<li><b>Planned test:</b> about 82 merchants. Half use Baaki, half work as today.</li>
+</ul></section>
+
+<section><h2>Business value <span style="font:400 8.4pt Plex;color:var(--ink3)">(price and costs are assumptions)</span></h2>
+<ul class="dots">
+<li><b>Merchant:</b> one saved GST amount of ₹36,000 pays for 36 months at ₹999. This counts only when the money would otherwise never have come.</li>
+<li><b>Razorpay:</b> its filing calls agents a new, recurring revenue <span class="k">layer.<sup> [1]</sup></span> Baaki opens it to B2B services. About 606 paying merchants would cover a two-person team.</li>
+</ul></section>
+</div>
+</div>
+
+<footer>
+<b>Prototype.</b> All data is invented. Razorpay, email, GST and accounting are stand-ins. Built with Claude Code. The agent uses Claude Opus 5.6. The demo replays its answers.<br>
+<b>Sources.</b> [1] <a href="https://razorpay.com/investor-relations/documents/Razorpay_UDRHP_I.pdf">Razorpay UDRHP-I, 2 Dec 2026, p.323–324</a>. [5] <a href="https://razorpay.com/newsroom/for-the-first-time-in-india-businesses-on-razorpayx-can-now-bank-with-ai-agents-that-work-while-they-sleep/">Razorpay newsroom, 1 Jun 2026</a>. [10] <a href="https://razorpay.com/docs/payments/invoices/subscribe-to-webhooks.md">Razorpay docs, invoice webhooks</a>. [17] <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter4/section13_v1.00.html">CGST Act, section 13</a>. <span class="k">[25–31]</span> Purchase terms of <a href="https://www.bharatpetroleum.in/images/files/general-purchase-conditions.pdf">BPCL</a>, <a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/legal-privacy/documents/ey-india-purchase-order-terms-conditions-v2.pdf">EY India</a>, <a href="https://www.biocon.com/docs/PO_terms_and_conditions.pdf">Biocon</a>, <a href="https://tenders.bhel.com/sites/default/files/TC-2026-09-17-01:08:50.pdf">BHEL</a>, <a href="https://www.magna.com/docs/default-source/suppliers---asia/india/revised-purchase-order-terms-and-conditions-for-india---effective-1st-september-2022.pdf?sfvrsn=6000fa9_14">Magna</a>, <a href="https://www.indoramaventures.com/storage/downloads/terms/IN_IVLDPIK/Purchase.pdf">Indorama</a>, <a href="https://greatship.com/upload/StandardTerms-and-Condition-for-Purchase-and-Supply-GSL180122021.pdf">Greatship</a>. [72] <a href="https://razorpay.com/blog/razorpay-agentic-platform/">Razorpay blog, 12 Mar 2026</a>. The buyer sample is small, not random.
+</footer>
+</body>
+</html>

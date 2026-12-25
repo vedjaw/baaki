@@ -1,0 +1,637 @@
+{
+ "notice": "Synthetic data. Every company, person, address, GSTIN and amount is invented.",
+ "firm": {
+  "name": "Kaveri Studio Pvt Ltd",
+  "sender": "Asha Menon",
+  "city": "Bengaluru",
+  "note": "28-person creative agency. Invented for this prototype."
+ },
+ "people": [
+  {
+   "name": "Asha Menon",
+   "role": "accounts",
+   "title": "Accounts"
+  },
+  {
+   "name": "Rohan Iyer",
+   "role": "owner",
+   "title": "Founder"
+  },
+  {
+   "name": "Meera Pai",
+   "role": "viewer",
+   "title": "Outside accountant"
+  }
+ ],
+ "clients": [
+  {
+   "id": "nimbus",
+   "name": "Nimbus Retail Pvt Ltd",
+   "short": "Nimbus",
+   "kind": "company",
+   "gstin": "29AAAAA0001A1Z5",
+   "contacts": [
+    {
+     "id": "nimbus_1",
+     "name": "Priya Nair",
+     "role": "Accounts payable",
+     "email": "priya@nimbusretail.example"
+    },
+    {
+     "id": "nimbus_2",
+     "name": "Dev Shah",
+     "role": "Marketing lead",
+     "email": "dev@nimbusretail.example"
+    }
+   ]
+  },
+  {
+   "id": "arka",
+   "name": "Arka Foods Pvt Ltd",
+   "short": "Arka",
+   "kind": "company",
+   "gstin": "29AAAAA0002A1Z4",
+   "contacts": [
+    {
+     "id": "arka_1",
+     "name": "Leela Rao",
+     "role": "Accounts payable",
+     "email": "accounts@arkafoods.example"
+    }
+   ]
+  },
+  {
+   "id": "tamarind",
+   "name": "Tamarind Health LLP",
+   "short": "Tamarind",
+   "kind": "company",
+   "gstin": "29AAAAA0003A1Z3",
+   "contacts": [
+    {
+     "id": "tamarind_1",
+     "name": "Joseph Mathew",
+     "role": "Finance manager",
+     "email": "joseph@tamarindhealth.example"
+    }
+   ]
+  },
+  {
+   "id": "veda",
+   "name": "Veda Interiors Pvt Ltd",
+   "short": "Veda",
+   "kind": "company",
+   "gstin": "27AAAAA0004A1Z2",
+   "contacts": [
+    {
+     "id": "veda_1",
+     "name": "Sneha Kulkarni",
+     "role": "Accounts payable",
+     "email": "sneha@vedainteriors.example"
+    }
+   ]
+  },
+  {
+   "id": "quill",
+   "name": "Quill Finance Pvt Ltd",
+   "short": "Quill",
+   "kind": "company",
+   "gstin": "27AAAAA0005A1Z1",
+   "contacts": [
+    {
+     "id": "quill_1",
+     "name": "Farah Khan",
+     "role": "Accounts payable",
+     "email": "farah@quillfinance.example"
+    },
+    {
+     "id": "quill_2",
+     "name": "Arjun Sethi",
+     "role": "Head of marketing",
+     "email": "arjun@quillfinance.example"
+    }
+   ]
+  },
+  {
+   "id": "meridian",
+   "name": "Meridian Freight Pvt Ltd",
+   "short": "Meridian",
+   "kind": "company",
+   "gstin": "33AAAAA0006A1Z0",
+   "contacts": [
+    {
+     "id": "meridian_1",
+     "name": "Karthik S",
+     "role": "Accounts payable",
+     "email": "karthik@meridianfreight.example"
+    }
+   ]
+  },
+  {
+   "id": "sagar",
+   "name": "Sagar Weaves Pvt Ltd",
+   "short": "Sagar",
+   "kind": "company",
+   "gstin": "24AAAAA0007A1Z9",
+   "contacts": [
+    {
+     "id": "sagar_1",
+     "name": "Hetal Patel",
+     "role": "Accounts payable",
+     "email": "hetal@sagarweaves.example"
+    }
+   ]
+  },
+  {
+   "id": "prism",
+   "name": "Prism Labs Pvt Ltd",
+   "short": "Prism",
+   "kind": "company",
+   "gstin": "29AAAAA0008A1Z8",
+   "contacts": [
+    {
+     "id": "prism_1",
+     "name": "Nikhil Jain",
+     "role": "Accounts payable",
+     "email": "nikhil@prismlabs.example"
+    }
+   ]
+  },
+  {
+   "id": "tarangpur",
+   "name": "Tarangpur Smart City Office",
+   "short": "Tarangpur",
+   "kind": "government",
+   "gstin": "29AAAAA0009A1Z7",
+   "contacts": [
+    {
+     "id": "tarangpur_1",
+     "name": "Section Officer",
+     "role": "Accounts section",
+     "email": "accounts@tarangpur.example"
+    }
+   ]
+  },
+  {
+   "id": "harbour",
+   "name": "Harbour Events Pvt Ltd",
+   "short": "Harbour",
+   "kind": "company",
+   "gstin": "30AAAAA0010A1Z6",
+   "contacts": [
+    {
+     "id": "harbour_1",
+     "name": "Maria D'Souza",
+     "role": "Accounts payable",
+     "email": "maria@harbourevents.example"
+    }
+   ]
+  },
+  {
+   "id": "lotus",
+   "name": "Lotus Kitchens Pvt Ltd",
+   "short": "Lotus",
+   "kind": "company",
+   "gstin": "29AAAAA0011A1Z4",
+   "contacts": [
+    {
+     "id": "lotus_1",
+     "name": "Imran Sheikh",
+     "role": "Accounts payable",
+     "email": "imran@lotuskitchens.example"
+    }
+   ]
+  },
+  {
+   "id": "coral",
+   "name": "Coral Hotels Pvt Ltd",
+   "short": "Coral",
+   "kind": "company",
+   "gstin": "30AAAAA0012A1Z2",
+   "contacts": [
+    {
+     "id": "coral_1",
+     "name": "Neha Kulkarni",
+     "role": "Accounts payable",
+     "email": "neha@coralhotels.example"
+    },
+    {
+     "id": "coral_2",
+     "name": "Rohan Das",
+     "role": "Project manager",
+     "email": "rohan@coralhotels.example"
+    }
+   ]
+  }
+ ],
+ "invoices": [
+  {
+   "number": "KS/26-27/0129",
+   "clientId": "tarangpur",
+   "issuedOn": "2026-11-09",
+   "dueOn": "2026-12-09",
+   "fee": 40000000,
+   "gst": 7200000,
+   "total": 47200000,
+   "work": "Public awareness film series"
+  },
+  {
+   "number": "KS/26-27/0131",
+   "clientId": "meridian",
+   "issuedOn": "2026-11-12",
+   "dueOn": "2026-12-12",
+   "fee": 4000000,
+   "gst": 720000,
+   "total": 4720000,
+   "work": "Driver safety posters"
+  },
+  {
+   "number": "KS/26-27/0133",
+   "clientId": "harbour",
+   "issuedOn": "2026-11-16",
+   "dueOn": "2026-12-01",
+   "fee": 10000000,
+   "gst": 1800000,
+   "total": 11800000,
+   "work": "Stage visuals"
+  },
+  {
+   "number": "KS/26-27/0134",
+   "clientId": "meridian",
+   "issuedOn": "2026-11-17",
+   "dueOn": "2026-12-17",
+   "fee": 6500000,
+   "gst": 1170000,
+   "total": 7670000,
+   "work": "Depot photography"
+  },
+  {
+   "number": "KS/26-27/0135",
+   "clientId": "sagar",
+   "issuedOn": "2026-11-18",
+   "dueOn": "2026-12-03",
+   "fee": 9000000,
+   "gst": 1620000,
+   "total": 10620000,
+   "work": "Product catalogue"
+  },
+  {
+   "number": "KS/26-27/0136",
+   "clientId": "veda",
+   "issuedOn": "2026-11-19",
+   "dueOn": "2026-12-04",
+   "fee": 25000000,
+   "gst": 4500000,
+   "total": 29500000,
+   "work": "Showroom launch campaign"
+  },
+  {
+   "number": "KS/26-27/0137",
+   "clientId": "meridian",
+   "issuedOn": "2026-11-20",
+   "dueOn": "2026-12-20",
+   "fee": 5500000,
+   "gst": 990000,
+   "total": 6490000,
+   "work": "Vehicle branding"
+  },
+  {
+   "number": "KS/26-27/0138",
+   "clientId": "quill",
+   "issuedOn": "2026-11-21",
+   "dueOn": "2026-12-06",
+   "fee": 12000000,
+   "gst": 2160000,
+   "total": 14160000,
+   "work": "Launch reels"
+  },
+  {
+   "number": "KS/26-27/0139",
+   "clientId": "arka",
+   "issuedOn": "2026-11-23",
+   "dueOn": "2026-12-08",
+   "fee": 15000000,
+   "gst": 2700000,
+   "total": 17700000,
+   "work": "Packaging refresh"
+  },
+  {
+   "number": "KS/26-27/0140",
+   "clientId": "tamarind",
+   "issuedOn": "2026-11-24",
+   "dueOn": "2026-12-09",
+   "fee": 8000000,
+   "gst": 1440000,
+   "total": 9440000,
+   "work": "Patient guide design"
+  },
+  {
+   "number": "KS/26-27/0141",
+   "clientId": "prism",
+   "issuedOn": "2026-11-25",
+   "dueOn": "2026-12-10",
+   "fee": 11000000,
+   "gst": 1980000,
+   "total": 12980000,
+   "work": "Product explainer"
+  },
+  {
+   "number": "KS/26-27/0142",
+   "clientId": "nimbus",
+   "issuedOn": "2026-11-27",
+   "dueOn": "2026-12-12",
+   "fee": 20000000,
+   "gst": 3600000,
+   "total": 23600000,
+   "work": "Festive campaign film"
+  },
+  {
+   "number": "KS/26-27/0145",
+   "clientId": "lotus",
+   "issuedOn": "2026-12-04",
+   "dueOn": "2026-12-19",
+   "fee": 15000000,
+   "gst": 2700000,
+   "total": 17700000,
+   "work": "Menu photography and packaging"
+  },
+  {
+   "number": "KS/26-27/0144",
+   "clientId": "coral",
+   "issuedOn": "2026-12-02",
+   "dueOn": "2026-12-17",
+   "fee": 8000000,
+   "gst": 1440000,
+   "total": 9440000,
+   "work": "Resort photography"
+  }
+ ],
+ "filings": [
+  {
+   "invoiceNumber": "KS/26-27/0129",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0131",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0133",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0134",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0135",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0136",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0137",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0138",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0139",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0140",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0142",
+   "status": "filed",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0141",
+   "status": "wrong_gstin",
+   "period": "November 2026",
+   "filedOn": "2026-12-10",
+   "reference": "AA2911260042117",
+   "gstinUsed": "29AAAAA0080A1Z8"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0145",
+   "status": "in_next_return",
+   "period": "December 2026",
+   "filedOn": null,
+   "reference": null,
+   "expectedOn": "2027-01-11"
+  },
+  {
+   "invoiceNumber": "KS/26-27/0144",
+   "status": "in_next_return",
+   "period": "December 2026",
+   "filedOn": null,
+   "reference": null,
+   "expectedOn": "2027-01-11"
+  }
+ ],
+ "documents": [
+  {
+   "id": "nimbus-po",
+   "clientId": "nimbus",
+   "kind": "purchase_order",
+   "title": "Purchase order NR-PO-2291",
+   "from": "Nimbus Retail, Procurement",
+   "date": "2026-11-03",
+   "text": "PURCHASE ORDER NR-PO-2291\nSupplier: Kaveri Studio Pvt Ltd\nScope: One festive campaign film, three cut-downs. Order value Rs 2,00,000 plus GST.\n11. Payment. Undisputed invoices are paid within 15 days of receipt.\n12. Intellectual property. All final files belong to the Buyer once the invoice is paid.\n14. Taxes. GST is payable in addition to the order value. The Buyer will release the GST component only after the invoice is reflected in the Buyer's GSTR-2B.\n15. Confidentiality. The Supplier will not publish the film before the launch date."
+  },
+  {
+   "id": "nimbus-advice",
+   "clientId": "nimbus",
+   "kind": "payment_advice",
+   "title": "Payment advice, 11 Dec",
+   "from": "Nimbus Retail, Accounts payable",
+   "date": "2026-12-11",
+   "text": "PAYMENT ADVICE (system generated)\nVendor: Kaveri Studio Pvt Ltd\nInvoice KS/26-27/0142 dated 27.11.2026\nInvoice value            2,36,000.00\nTDS @ 10% (sec 393(1), earlier 194J)    20,000.00\nOn hold - tax component    36,000.00\nNet paid by NEFT         1,80,000.00",
+   "invoices": [
+    "KS/26-27/0142"
+   ]
+  },
+  {
+   "id": "arka-advice",
+   "clientId": "arka",
+   "kind": "payment_advice",
+   "title": "Payment advice, 9 Dec",
+   "from": "Arka Foods, Accounts",
+   "date": "2026-12-09",
+   "text": "Dear Vendor,\nPayment for KS/26-27/0139 has been processed.\nBill amount 1,77,000. Less TDS 2% on 1,50,000 = 3,000. Paid 1,74,000.\nThanks, Arka Accounts",
+   "invoices": [
+    "KS/26-27/0139"
+   ]
+  },
+  {
+   "id": "tamarind-mail",
+   "clientId": "tamarind",
+   "kind": "email",
+   "title": "Re: Invoice 0140",
+   "from": "Joseph Mathew, Tamarind Health",
+   "date": "2026-12-10",
+   "text": "Hello Asha,\nWe have released payment for the patient guide invoice today. TDS @10% has been deducted on the invoice value of Rs 94,400, so you will receive Rs 84,960.\nRegards,\nJoseph",
+   "invoices": [
+    "KS/26-27/0140"
+   ]
+  },
+  {
+   "id": "veda-order",
+   "clientId": "veda",
+   "kind": "work_order",
+   "title": "Work order VI/118",
+   "from": "Veda Interiors, Projects",
+   "date": "2026-10-28",
+   "text": "WORK ORDER VI/118\nWork: Showroom launch campaign. Value Rs 2,50,000 + GST 18%.\nClause 6. Performance security. 8% of the work order value (before GST) will be kept back from the bill and paid on 4 January 2027, thirty days after handover.\nClause 7. Statutory deductions will be made as applicable.\nClause 9. Delays beyond ten days need written approval."
+  },
+  {
+   "id": "veda-note",
+   "clientId": "veda",
+   "kind": "payment_advice",
+   "title": "Payment note, 8 Dec",
+   "from": "Veda Interiors, Accounts payable",
+   "date": "2026-12-08",
+   "text": "Payment note. Bill KS/26-27/0136.\nPaid Rs 2,70,000 after contract TDS @ 2% (Rs 5,000) and security as per WO clause 6.",
+   "invoices": [
+    "KS/26-27/0136"
+   ]
+  },
+  {
+   "id": "quill-mail",
+   "clientId": "quill",
+   "kind": "email",
+   "title": "Launch reels - payment",
+   "from": "Arjun Sethi, Quill Finance",
+   "date": "2026-12-10",
+   "text": "Hi Asha,\nFinance has cleared the reels invoice after the usual 2% TDS.\nTwo of the five reels reached us four days after the launch window closed, so we could not run them with the paid campaign. We have taken Rs 15,000 off this bill for that.\nHappy with the rest of the work, by the way.\nArjun",
+   "invoices": [
+    "KS/26-27/0138"
+   ]
+  },
+  {
+   "id": "meridian-advice",
+   "clientId": "meridian",
+   "kind": "payment_advice",
+   "title": "Remittance advice, 9 Dec",
+   "from": "Meridian Freight, Accounts",
+   "date": "2026-12-09",
+   "text": "REMITTANCE ADVICE\nBill no.          Bill amt     TDS 2%    Paid\nKS/26-27/0131     47,200         800     46,400\nKS/26-27/0134     76,700       1,300     75,400\nTotal transferred by NEFT               1,21,800",
+   "invoices": [
+    "KS/26-27/0131",
+    "KS/26-27/0134",
+    "KS/26-27/0137"
+   ]
+  },
+  {
+   "id": "prism-mail",
+   "clientId": "prism",
+   "kind": "email",
+   "title": "Invoice 0141 payment",
+   "from": "Nikhil Jain, Prism Labs",
+   "date": "2026-12-14",
+   "text": "Hi Asha,\nBase amount aaj transfer kar diya hai, 2% TDS kaat ke. GST wala part abhi hold pe hai kyunki aapka invoice humare 2B mein nahi dikh raha. Jaise hi dikhega, release kar denge.\nNikhil",
+   "invoices": [
+    "KS/26-27/0141"
+   ]
+  },
+  {
+   "id": "tarangpur-memo",
+   "clientId": "tarangpur",
+   "kind": "payment_advice",
+   "title": "Sanction memo 88/2026",
+   "from": "Tarangpur Smart City Office",
+   "date": "2026-12-04",
+   "text": "SANCTION MEMO 88/2026\nBill KS/26-27/0129 passed for Rs 4,72,000.\nDeductions: Income tax TDS @ 2% Rs 8,000. GST TDS @ 2% (CGST 1% + SGST 1%) Rs 8,000.\nNet payable Rs 4,56,000.",
+   "invoices": [
+    "KS/26-27/0129"
+   ]
+  },
+  {
+   "id": "harbour-mail",
+   "clientId": "harbour",
+   "kind": "email",
+   "title": "Payment for stage visuals",
+   "from": "Maria D'Souza, Harbour Events",
+   "date": "2026-12-03",
+   "text": "Dear Asha,\nWe have paid Rs 98,000 against KS/26-27/0133 after TDS of Rs 2,000.\nAs per our finance policy the GST amount is kept on hold for all vendors till input credit is available to us on the portal.\nRegards,\nMaria",
+   "invoices": [
+    "KS/26-27/0133"
+   ]
+  },
+  {
+   "id": "lotus-note",
+   "clientId": "lotus",
+   "kind": "payment_advice",
+   "title": "Payment note, 16 Dec",
+   "from": "Imran Sheikh",
+   "date": "2026-12-16",
+   "text": "Hello Asha ji,\nBill 0145 ka payment aaj kar diya hai, 1,35,000 by NEFT.\nTDS 10% base amount pe kaat liya hai.\nBaaki GST ka paisa 2B mein aane ke baad hi release hoga, ye humari policy hai.\nImran, Lotus Kitchens",
+   "invoices": [
+    "KS/26-27/0145"
+   ]
+  },
+  {
+   "id": "coral-advice",
+   "clientId": "coral",
+   "kind": "payment_advice",
+   "title": "Payment advice, 16 Dec",
+   "from": "Coral Hotels, Accounts payable",
+   "date": "2026-12-16",
+   "text": "PAYMENT ADVICE\nVendor: Kaveri Studio Pvt Ltd\nInvoice KS/26-27/0144 dated 02.12.2026\nInvoice value            94,400.00\nTDS @ 10%    8,000.00\nNet paid by NEFT         86,400.00",
+   "invoices": [
+    "KS/26-27/0144"
+   ]
+  },
+  {
+   "id": "coral-mail",
+   "clientId": "coral",
+   "kind": "email",
+   "title": "Resort photos - payment",
+   "from": "Rohan Das, Coral Hotels",
+   "date": "2026-12-15",
+   "text": "Hi Asha,\nThe photos look great. We are paying invoice 0144 tomorrow.\nWe are keeping back Rs 8,000, which is our 10% retention. You will get it after the final handover.\nRohan",
+   "invoices": [
+    "KS/26-27/0144"
+   ]
+  }
+ ]
+}
